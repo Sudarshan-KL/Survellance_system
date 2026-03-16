@@ -1,0 +1,121 @@
+facility_id,facility_name,facility_type,district,state,latitude,longitude
+KA-BIDAR-PHC1,Bidar PHC1,PHC1,Bidar,Karnataka,17.912197,77.204815
+KA-BIDAR-PHC2,Bidar PHC2,PHC2,Bidar,Karnataka,17.992197,77.204815
+KA-BIDAR-CHC,Bidar CHC,CHC,Bidar,Karnataka,17.922197,77.254815
+KA-BIDAR-DISTRICTHOSPITAL,Bidar District Hospital,District Hospital,Bidar,Karnataka,17.982197,77.254815
+KA-KALABURA-PHC1,Kalaburagi PHC1,PHC1,Kalaburagi,Karnataka,17.220364,76.849027
+KA-KALABURA-PHC2,Kalaburagi PHC2,PHC2,Kalaburagi,Karnataka,17.300364,76.849027
+KA-KALABURA-CHC,Kalaburagi CHC,CHC,Kalaburagi,Karnataka,17.230364,76.899027
+KA-KALABURA-DISTRICTHOSPITAL,Kalaburagi District Hospital,District Hospital,Kalaburagi,Karnataka,17.290364,76.899027
+KA-BELAGAVI-PHC1,Belagavi PHC1,PHC1,Belagavi,Karnataka,16.081044,74.803814
+KA-BELAGAVI-PHC2,Belagavi PHC2,PHC2,Belagavi,Karnataka,16.161044,74.803814
+KA-BELAGAVI-CHC,Belagavi CHC,CHC,Belagavi,Karnataka,16.091044,74.853814
+KA-BELAGAVI-DISTRICTHOSPITAL,Belagavi District Hospital,District Hospital,Belagavi,Karnataka,16.151044,74.853814
+KA-YADGIR-PHC1,Yadgir PHC1,PHC1,Yadgir,Karnataka,16.58687,76.892535
+KA-YADGIR-PHC2,Yadgir PHC2,PHC2,Yadgir,Karnataka,16.66687,76.892535
+KA-YADGIR-CHC,Yadgir CHC,CHC,Yadgir,Karnataka,16.59687,76.942535
+KA-YADGIR-DISTRICTHOSPITAL,Yadgir District Hospital,District Hospital,Yadgir,Karnataka,16.65687,76.942535
+KA-BAGALKOT-PHC1,Bagalkote PHC1,PHC1,Bagalkote,Karnataka,16.181378,75.605604
+KA-BAGALKOT-PHC2,Bagalkote PHC2,PHC2,Bagalkote,Karnataka,16.261378,75.605604
+KA-BAGALKOT-CHC,Bagalkote CHC,CHC,Bagalkote,Karnataka,16.191378,75.655604
+KA-BAGALKOT-DISTRICTHOSPITAL,Bagalkote District Hospital,District Hospital,Bagalkote,Karnataka,16.251378,75.655604
+KA-RAICHUR-PHC1,Raichur PHC1,PHC1,Raichur,Karnataka,16.050697,76.8718
+KA-RAICHUR-PHC2,Raichur PHC2,PHC2,Raichur,Karnataka,16.130697,76.8718
+KA-RAICHUR-CHC,Raichur CHC,CHC,Raichur,Karnataka,16.060697,76.9218
+KA-RAICHUR-DISTRICTHOSPITAL,Raichur District Hospital,District Hospital,Raichur,Karnataka,16.120697,76.9218
+KA-KOPPAL-PHC1,Koppal PHC1,PHC1,Koppal,Karnataka,15.522559,76.201503
+KA-KOPPAL-PHC2,Koppal PHC2,PHC2,Koppal,Karnataka,15.602559,76.201503
+KA-KOPPAL-CHC,Koppal CHC,CHC,Koppal,Karnataka,15.532559,76.251503
+KA-KOPPAL-DISTRICTHOSPITAL,Koppal District Hospital,District Hospital,Koppal,Karnataka,15.592559,76.251503
+KA-GADAG-PHC1,Gadag PHC1,PHC1,Gadag,Karnataka,15.391491,75.645297
+KA-GADAG-PHC2,Gadag PHC2,PHC2,Gadag,Karnataka,15.471491,75.645297
+KA-GADAG-CHC,Gadag CHC,CHC,Gadag,Karnataka,15.401491,75.695297
+KA-GADAG-DISTRICTHOSPITAL,Gadag District Hospital,District Hospital,Gadag,Karnataka,15.461491,75.695297
+KA-BALLARI-PHC1,Ballari PHC1,PHC1,Ballari,Karnataka,15.070077,76.512681
+KA-BALLARI-PHC2,Ballari PHC2,PHC2,Ballari,Karnataka,15.150077,76.512681
+KA-BALLARI-CHC,Ballari CHC,CHC,Ballari,Karnataka,15.080077,76.562681
+KA-BALLARI-DISTRICTHOSPITAL,Ballari District Hospital,District Hospital,Ballari,Karnataka,15.140077,76.562681
+KA-DHARWAD-PHC1,Dharwad PHC1,PHC1,Dharwad,Karnataka,15.35021,75.13235
+KA-DHARWAD-PHC2,Dharwad PHC2,PHC2,Dharwad,Karnataka,15.43021,75.13235
+KA-DHARWAD-CHC,Dharwad CHC,CHC,Dharwad,Karnataka,15.36021,75.18235
+KA-DHARWAD-DISTRICTHOSPITAL,Dharwad District Hospital,District Hospital,Dharwad,Karnataka,15.42021,75.18235
+KA-UTTARAKA-PHC1,Uttara Kannada PHC1,PHC1,Uttara Kannada,Karnataka,14.751506,74.599686
+KA-UTTARAKA-PHC2,Uttara Kannada PHC2,PHC2,Uttara Kannada,Karnataka,14.831506,74.599686
+KA-UTTARAKA-CHC,Uttara Kannada CHC,CHC,Uttara Kannada,Karnataka,14.761506,74.649686
+KA-UTTARAKA-DISTRICTHOSPITAL,Uttara Kannada District Hospital,District Hospital,Uttara Kannada,Karnataka,14.821506,74.649686
+KA-HAVERI-PHC1,Haveri PHC1,PHC1,Haveri,Karnataka,14.698869,75.39652
+KA-HAVERI-PHC2,Haveri PHC2,PHC2,Haveri,Karnataka,14.778869,75.39652
+KA-HAVERI-CHC,Haveri CHC,CHC,Haveri,Karnataka,14.708869,75.44652
+KA-HAVERI-DISTRICTHOSPITAL,Haveri District Hospital,District Hospital,Haveri,Karnataka,14.768869,75.44652
+KA-CHITRADU-PHC1,Chitradurga PHC1,PHC1,Chitradurga,Karnataka,14.128629,76.495224
+KA-CHITRADU-PHC2,Chitradurga PHC2,PHC2,Chitradurga,Karnataka,14.208629,76.495224
+KA-CHITRADU-CHC,Chitradurga CHC,CHC,Chitradurga,Karnataka,14.138629,76.545224
+KA-CHITRADU-DISTRICTHOSPITAL,Chitradurga District Hospital,District Hospital,Chitradurga,Karnataka,14.198629,76.545224
+KA-DAVANAGE-PHC1,Davanagere PHC1,PHC1,Davanagere,Karnataka,14.368777,75.934102
+KA-DAVANAGE-PHC2,Davanagere PHC2,PHC2,Davanagere,Karnataka,14.448777,75.934102
+KA-DAVANAGE-CHC,Davanagere CHC,CHC,Davanagere,Karnataka,14.378777,75.984102
+KA-DAVANAGE-DISTRICTHOSPITAL,Davanagere District Hospital,District Hospital,Davanagere,Karnataka,14.438777,75.984102
+KA-SHIVAMOG-PHC1,Shivamogga PHC1,PHC1,Shivamogga,Karnataka,14.003251,75.200197
+KA-SHIVAMOG-PHC2,Shivamogga PHC2,PHC2,Shivamogga,Karnataka,14.083251,75.200197
+KA-SHIVAMOG-CHC,Shivamogga CHC,CHC,Shivamogga,Karnataka,14.013251,75.250197
+KA-SHIVAMOG-DISTRICTHOSPITAL,Shivamogga District Hospital,District Hospital,Shivamogga,Karnataka,14.073251,75.250197
+KA-UDUPI-PHC1,Udupi PHC1,PHC1,Udupi,Karnataka,13.458279,74.852255
+KA-UDUPI-PHC2,Udupi PHC2,PHC2,Udupi,Karnataka,13.538279,74.852255
+KA-UDUPI-CHC,Udupi CHC,CHC,Udupi,Karnataka,13.468279,74.902255
+KA-UDUPI-DISTRICTHOSPITAL,Udupi District Hospital,District Hospital,Udupi,Karnataka,13.528279,74.902255
+KA-CHIKKAMA-PHC1,Chikkamagaluru PHC1,PHC1,Chikkamagaluru,Karnataka,13.414681,75.670662
+KA-CHIKKAMA-PHC2,Chikkamagaluru PHC2,PHC2,Chikkamagaluru,Karnataka,13.494681,75.670662
+KA-CHIKKAMA-CHC,Chikkamagaluru CHC,CHC,Chikkamagaluru,Karnataka,13.424681,75.720662
+KA-CHIKKAMA-DISTRICTHOSPITAL,Chikkamagaluru District Hospital,District Hospital,Chikkamagaluru,Karnataka,13.484681,75.720662
+KA-CHIKKABA-PHC1,Chikkaballapura PHC1,PHC1,Chikkaballapura,Karnataka,13.538041,77.815226
+KA-CHIKKABA-PHC2,Chikkaballapura PHC2,PHC2,Chikkaballapura,Karnataka,13.618041,77.815226
+KA-CHIKKABA-CHC,Chikkaballapura CHC,CHC,Chikkaballapura,Karnataka,13.548041,77.865226
+KA-CHIKKABA-DISTRICTHOSPITAL,Chikkaballapura District Hospital,District Hospital,Chikkaballapura,Karnataka,13.608041,77.865226
+KA-HASSAN-PHC1,Hassan PHC1,PHC1,Hassan,Karnataka,12.956473,76.087837
+KA-HASSAN-PHC2,Hassan PHC2,PHC2,Hassan,Karnataka,13.036473,76.087837
+KA-HASSAN-CHC,Hassan CHC,CHC,Hassan,Karnataka,12.966473,76.137837
+KA-HASSAN-DISTRICTHOSPITAL,Hassan District Hospital,District Hospital,Hassan,Karnataka,13.026473,76.137837
+KA-KOLAR-PHC1,Kolar PHC1,PHC1,Kolar,Karnataka,13.099732,78.197843
+KA-KOLAR-PHC2,Kolar PHC2,PHC2,Kolar,Karnataka,13.179732,78.197843
+KA-KOLAR-CHC,Kolar CHC,CHC,Kolar,Karnataka,13.109732,78.247843
+KA-KOLAR-DISTRICTHOSPITAL,Kolar District Hospital,District Hospital,Kolar,Karnataka,13.169732,78.247843
+KA-BENGALUR-PHC1,Bengaluru Rural PHC1,PHC1,Bengaluru Rural,Karnataka,13.187292,77.55407
+KA-BENGALUR-PHC2,Bengaluru Rural PHC2,PHC2,Bengaluru Rural,Karnataka,13.267292,77.55407
+KA-BENGALUR-CHC,Bengaluru Rural CHC,CHC,Bengaluru Rural,Karnataka,13.197292,77.60407
+KA-BENGALUR-DISTRICTHOSPITAL,Bengaluru Rural District Hospital,District Hospital,Bengaluru Rural,Karnataka,13.257292,77.60407
+KA-DAKSHINA-PHC1,Dakshina Kannada PHC1,PHC1,Dakshina Kannada,Karnataka,12.812894,75.230776
+KA-DAKSHINA-PHC2,Dakshina Kannada PHC2,PHC2,Dakshina Kannada,Karnataka,12.892894,75.230776
+KA-DAKSHINA-CHC,Dakshina Kannada CHC,CHC,Dakshina Kannada,Karnataka,12.822894,75.280776
+KA-DAKSHINA-DISTRICTHOSPITAL,Dakshina Kannada District Hospital,District Hospital,Dakshina Kannada,Karnataka,12.882894,75.280776
+KA-BANGALOR-PHC1,Bangalore PHC1,PHC1,Bangalore,Karnataka,12.911825,77.573696
+KA-BANGALOR-PHC2,Bangalore PHC2,PHC2,Bangalore,Karnataka,12.991825,77.573696
+KA-BANGALOR-CHC,Bangalore CHC,CHC,Bangalore,Karnataka,12.921825,77.623696
+KA-BANGALOR-DISTRICTHOSPITAL,Bangalore District Hospital,District Hospital,Bangalore,Karnataka,12.981825,77.623696
+KA-KODAGU-PHC1,Kodagu PHC1,PHC1,Kodagu,Karnataka,12.284924,75.78084
+KA-KODAGU-PHC2,Kodagu PHC2,PHC2,Kodagu,Karnataka,12.364924,75.78084
+KA-KODAGU-CHC,Kodagu CHC,CHC,Kodagu,Karnataka,12.294924,75.83084
+KA-KODAGU-DISTRICTHOSPITAL,Kodagu District Hospital,District Hospital,Kodagu,Karnataka,12.354924,75.83084
+KA-CHAMARAJ-PHC1,Chamarajanagar PHC1,PHC1,Chamarajanagar,Karnataka,11.918304,77.07762
+KA-CHAMARAJ-PHC2,Chamarajanagar PHC2,PHC2,Chamarajanagar,Karnataka,11.998304,77.07762
+KA-CHAMARAJ-CHC,Chamarajanagar CHC,CHC,Chamarajanagar,Karnataka,11.928304,77.12762
+KA-CHAMARAJ-DISTRICTHOSPITAL,Chamarajanagar District Hospital,District Hospital,Chamarajanagar,Karnataka,11.988304,77.12762
+KA-TUMKUR-PHC1,Tumkur PHC1,PHC1,Tumkur,Karnataka,13.481664,76.926195
+KA-TUMKUR-PHC2,Tumkur PHC2,PHC2,Tumkur,Karnataka,13.561664,76.926195
+KA-TUMKUR-CHC,Tumkur CHC,CHC,Tumkur,Karnataka,13.491664,76.976195
+KA-TUMKUR-DISTRICTHOSPITAL,Tumkur District Hospital,District Hospital,Tumkur,Karnataka,13.551664,76.976195
+KA-RAMANAGA-PHC1,Ramanagara PHC1,PHC1,Ramanagara,Karnataka,12.639187,77.315354
+KA-RAMANAGA-PHC2,Ramanagara PHC2,PHC2,Ramanagara,Karnataka,12.719187,77.315354
+KA-RAMANAGA-CHC,Ramanagara CHC,CHC,Ramanagara,Karnataka,12.649187,77.365354
+KA-RAMANAGA-DISTRICTHOSPITAL,Ramanagara District Hospital,District Hospital,Ramanagara,Karnataka,12.709187,77.365354
+KA-MANDYA-PHC1,Mandya PHC1,PHC1,Mandya,Karnataka,12.571481,76.777229
+KA-MANDYA-PHC2,Mandya PHC2,PHC2,Mandya,Karnataka,12.651481,76.777229
+KA-MANDYA-CHC,Mandya CHC,CHC,Mandya,Karnataka,12.581481,76.827229
+KA-MANDYA-DISTRICTHOSPITAL,Mandya District Hospital,District Hospital,Mandya,Karnataka,12.641481,76.827229
+KA-MYSORE-PHC1,Mysore PHC1,PHC1,Mysore,Karnataka,12.170534,76.420352
+KA-MYSORE-PHC2,Mysore PHC2,PHC2,Mysore,Karnataka,12.250534,76.420352
+KA-MYSORE-CHC,Mysore CHC,CHC,Mysore,Karnataka,12.180534,76.470352
+KA-MYSORE-DISTRICTHOSPITAL,Mysore District Hospital,District Hospital,Mysore,Karnataka,12.240534,76.470352
+KA-VIJAYAPU-PHC1,Vijayapura PHC1,PHC1,Vijayapura,Karnataka,16.754495,75.932879
+KA-VIJAYAPU-PHC2,Vijayapura PHC2,PHC2,Vijayapura,Karnataka,16.834495,75.932879
+KA-VIJAYAPU-CHC,Vijayapura CHC,CHC,Vijayapura,Karnataka,16.764495,75.982879
+KA-VIJAYAPU-DISTRICTHOSPITAL,Vijayapura District Hospital,District Hospital,Vijayapura,Karnataka,16.824495,75.982879
